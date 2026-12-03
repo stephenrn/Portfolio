@@ -998,12 +998,14 @@ button {
 
 .folder--yellow {
   --fc: var(--folder-yellow);
+  --fc-deep: #f0a237;
   height: calc(420 * var(--k));
   z-index: 1;
 }
 
 .folder--lilac {
   --fc: var(--folder-lilac);
+  --fc-deep: #a97be6;
   height: calc(440 * var(--k));
   margin-top: calc(-36 * var(--k));
   z-index: 2;
@@ -1011,6 +1013,7 @@ button {
 
 .folder--orange {
   --fc: var(--folder-orange);
+  --fc-deep: #e8622c;
   height: auto;
   margin-top: calc(-35.4 * var(--k));
   z-index: 3;
@@ -1083,7 +1086,11 @@ button {
   right: 0;
   top: calc(68 * var(--k));
   bottom: 0;
-  background: var(--fc);
+  /* Flat at the top so it meets the tab seamlessly, deepening toward the
+     bottom-right corner. */
+  background:
+    radial-gradient(85% 120% at 100% 100%, var(--fc-deep), transparent 72%),
+    linear-gradient(180deg, var(--fc) 20%, color-mix(in oklab, var(--fc), var(--fc-deep) 45%));
   border-radius: 0 calc(28 * var(--k)) calc(28 * var(--k)) calc(28 * var(--k));
 }
 
@@ -1156,17 +1163,23 @@ button {
   margin-top: calc(15.5 * var(--k));
 }
 
+/* Heading and blurb share one row: the blurb's last line sits on the
+   heading's baseline and its right edge lines up with the skills panel. */
+.bring-intro {
+  display: flex;
+  align-items: flex-end;
+  align-items: last baseline;
+  justify-content: space-between;
+  gap: calc(48 * var(--k));
+  margin-bottom: calc(28 * var(--k));
+}
+
 .bring-intro .folder-heading {
-  position: absolute;
-  left: calc(48 * var(--k));
-  top: calc(137 * var(--k));
   white-space: nowrap;
 }
 
 .bring-intro .folder-text {
-  position: absolute;
-  left: calc(663.4 * var(--k));
-  top: calc(108 * var(--k));
+  flex: none;
   width: calc(520 * var(--k));
 }
 
@@ -1492,7 +1505,7 @@ button {
 
 /* skills keyboard */
 .folder--orange .folder-content {
-  padding: calc(226 * var(--k)) calc(48 * var(--k)) calc(50 * var(--k));
+  padding: calc(137 * var(--k)) calc(48 * var(--k)) calc(50 * var(--k));
 }
 
 .skills {
@@ -3339,6 +3352,11 @@ img.pc {
   .bring-intro .folder-text {
     position: static;
     width: auto;
+  }
+
+  .bring-intro {
+    display: block;
+    margin-bottom: 0;
   }
 
   .cassette-wrap {

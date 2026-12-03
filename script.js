@@ -22,7 +22,7 @@
     procurement: {
       title: 'Procurement Workflow Optimization System',
       kicker: 'Undergraduate thesis',
-      desc: 'Built for the Procurement Office of Manuel S. Enverga University Foundation and now live across 66 departments. Requesters file PR/JO forms in one place, every signatory step is timed and flagged when it runs late, and a prioritization module picks which waiting requests to release when the budget can’t cover all of them.',
+      desc: 'Built for the Procurement Office of Manuel S. Enverga University Foundation and now used by 66 departments. Requesters file PR/JO forms in one place, every signatory step is timed and flagged when it runs late, and a prioritization module picks which waiting requests to release when the budget can’t cover all of them.',
       role: 'Team leader · team of 3',
       stack: 'C# · .NET · SQL',
       link: {

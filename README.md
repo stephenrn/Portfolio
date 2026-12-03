@@ -18,7 +18,7 @@ Quezon City, Philippines
 
 ## About me
 
-I’m a BS Computer Science student at Manuel S. Enverga University Foundation, majoring in Software Engineering (class of 2027, GWA 1.33). I lead software projects where tech meets operations: planning the work, mapping the process and keeping the team and stakeholders on the same page.
+I’m a BS Computer Science student at Manuel S. Enverga University Foundation, majoring in Software Engineering (class of 2027, GWA 1.30). I lead software projects where tech meets operations: planning the work, mapping the process and keeping the team and stakeholders on the same page.
 
 I’m looking for **on-the-job training** in tech project management or business analysis.
 
@@ -26,7 +26,7 @@ I’m looking for **on-the-job training** in tech project management or business
 
 | Project | Summary | Built with |
 | --- | --- | --- |
-| **Procurement Workflow Optimization System**<br><sub>Undergraduate thesis · Team leader</sub> | Led a team of 3 to deliver the university’s official procurement system, now live across 66 departments. Shows where approvals stall, forecasts delay risk and ranks the queue with quantum-inspired heuristics. [Request a demo](mailto:stephenrainevilleta16@gmail.com?subject=Demo%20request%20%E2%80%94%20Procurement%20Workflow%20Optimization%20System) | C#, .NET, SQL |
+| **Procurement Workflow Optimization System**<br><sub>Undergraduate thesis · Team leader</sub> | Led a team of 3 to deliver the university’s official procurement system, now used by 66 departments. Shows where approvals stall, forecasts delay risk and ranks the queue with quantum-inspired heuristics. [Request a demo](mailto:stephenrainevilleta16@gmail.com?subject=Demo%20request%20%E2%80%94%20Procurement%20Workflow%20Optimization%20System) | C#, .NET, SQL |
 | [**CheckMatePH**](https://github.com/jpmartirez/checkmateph)<br><sub>Top 6 team, SIKAPTala 2026 · Project manager</sub> | Managed a team of 7 building AI-powered fact-checking for political claims and civic engagement. | Next.js, TypeScript, Supabase, OpenAI API |
 | [**Unloque**](https://github.com/stephenrn/Unloque)<br><sub>Welfare access & analytics · Project manager</sub> | Managed a team of 4 building a welfare map that flags underserved areas in real time. | Flutter, Firebase, Next.js |
 | [**Liwanag**](https://github.com/p-ragudo/capstone_openit)<br><sub>Open iT Bootcamp 2026 · built in 17 hours</sub> | Tracks household energy use and estimates the electricity bill before it arrives. | React, ASP.NET Core, PostgreSQL, Docker |
