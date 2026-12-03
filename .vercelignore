@@ -1,0 +1,6 @@
+# Not part of the website
+.env*
+.vercel
+.DS_Store
+README.md
+images/readme/

@@ -14,7 +14,7 @@
   const isMobile = () => window.matchMedia('(max-width: 759px)').matches;
 
   const EMAIL = 'stephenrainevilleta16@gmail.com';
-  const RESUME = 'StephenRaine_Villeta_Resume.pdf';
+  const RESUME = 'StephenRaine_Villeta_Resume_TechPM.pdf';
 
   /* ───────────── Data ───────────── */
 
@@ -22,7 +22,8 @@
     procurement: {
       title: 'Procurement Workflow Optimization System',
       kicker: 'Undergraduate thesis',
-      desc: 'Built for the Procurement Office of Manuel S. Enverga University Foundation. Requesters file PR/JO forms in one place, every signatory step is timed and flagged when it runs late, and a prioritization module picks which waiting requests to release when the budget can’t cover all of them.',
+      desc: 'Built for the Procurement Office of Manuel S. Enverga University Foundation and now live across 66 departments. Requesters file PR/JO forms in one place, every signatory step is timed and flagged when it runs late, and a prioritization module picks which waiting requests to release when the budget can’t cover all of them.',
+      role: 'Team leader · team of 3',
       stack: 'C# · .NET · SQL',
       link: {
         href: `mailto:${EMAIL}?subject=${encodeURIComponent('Demo request: Procurement Workflow Optimization System')}`,
@@ -41,6 +42,7 @@
       title: 'CheckMatePH',
       kicker: 'Top 6 · SiKAPTala 2026',
       desc: 'Built with team Debuggerinas for SiKAPTala 2026, the national CS & IT competition, where our team finished in the Top 6 of 353 student participants. Every political post is fact-checked by AI before it goes live, with verified politician profiles, a promise-vs-action tracker and real-time debate rooms.',
+      role: 'Project manager · team of 7',
       stack: 'Next.js · TypeScript · Supabase · OpenAI API',
       link: { href: 'https://github.com/jpmartirez/checkmateph', label: 'View on GitHub' },
       shots: [
@@ -55,6 +57,7 @@
       title: 'Unloque',
       kicker: 'Welfare access & analytics',
       desc: 'A Flutter app for applying to DSWD, DOH and DOST programs in one place. A welfare distribution map of Quezon Province compares population with beneficiaries per municipality, and AI insights flag the areas that are underserved.',
+      role: 'Project manager · team of 4',
       stack: 'Flutter · Firebase · Next.js',
       link: { href: 'https://github.com/stephenrn/Unloque', label: 'View on GitHub' },
       shots: [
@@ -682,7 +685,10 @@
         lbParts.title.textContent = project.title;
         lbParts.caption.textContent = item.caption;
         lbParts.desc.textContent = project.desc;
-        setMeta([['Built with', project.stack]]);
+        setMeta([
+          ['My role', project.role],
+          ['Built with', project.stack],
+        ]);
         lbParts.actions.textContent = '';
         lbParts.actions.append(makeBtn(project.link.href, project.link.label, { primary: true }));
       },
